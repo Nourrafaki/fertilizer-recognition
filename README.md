@@ -36,7 +36,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173. Run the tests with `pytest` from `backend/`.
+Open http://localhost:5173. Run the tests with `pytest` from `backend/`. Six of the 21 tests need the dataset (see Training).
 
 ## API
 
